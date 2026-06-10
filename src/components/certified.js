@@ -7,8 +7,6 @@ import {
   FaLock,
   FaRocket,
   FaCloud,
-  FaChartLine,
-  FaRobot,
 } from "react-icons/fa";
 
 const sliders = [
